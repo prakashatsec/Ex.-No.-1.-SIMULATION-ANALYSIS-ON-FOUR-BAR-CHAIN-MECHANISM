@@ -28,6 +28,9 @@ Join B to C and D to C
 
 ## Output:
 
+<img width="975" height="635" alt="Screenshot 2026-12-02 154241" src="https://github.com/user-attachments/assets/89c0102c-3009-4290-9f91-d1f954857d92" />
+<img width="989" height="488" alt="Screenshot 2026-12-02 152505" src="https://github.com/user-attachments/assets/c632f54f-0676-4c5e-81aa-ed00759d7d91" />
+<img width="992" height="629" alt="Screenshot 2026-12-02 152443" src="https://github.com/user-attachments/assets/a3f54ee4-3552-457b-9596-3dabe44c38c2" />
 
 ### Name:prakashraj S
 ### Register Number:26018956
