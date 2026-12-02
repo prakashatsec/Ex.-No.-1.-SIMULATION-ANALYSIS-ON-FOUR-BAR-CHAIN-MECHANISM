@@ -11,7 +11,7 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/03952954-387e-4fd3-a1a0-a8dd4b82ae07)
 
 ## REQUIREMENTS:
-###  ●	Mech Analyzer software.
+###  ● virtual lab
 ###  ●	Processor: Minimum 1.5 GHz
 ###  ●	RAM: Minimum 512 MB
 ###  ●	Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
@@ -25,6 +25,7 @@
 ### 3.With B as the centre and 120 mm as the radius, draw an arc.
 ### 4.With D as the centre and 60 mm as the radius, draw another arc to intersect the first arc at C.
 Join B to C and D to C 
+this apllication done with virtual lab
 
 ## Output:
 
